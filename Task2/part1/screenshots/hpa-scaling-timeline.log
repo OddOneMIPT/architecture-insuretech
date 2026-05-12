@@ -1,0 +1,87 @@
+=== T+0s ===
+NAME                                          REFERENCE            TARGETS            MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   memory: 103%/80%   1         10        3          4m52s
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-56fc9d74d8-cbh7z   1/1     Running   0          2m20s
+pod/testapp-56fc9d74d8-cc98s   1/1     Running   0          37s
+pod/testapp-56fc9d74d8-jt5g2   1/1     Running   0          97s
+
+=== T+30s ===
+NAME                                          REFERENCE            TARGETS            MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   memory: 107%/80%   1         10        3          5m22s
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-56fc9d74d8-cbh7z   1/1     Running   0          2m50s
+pod/testapp-56fc9d74d8-cc98s   1/1     Running   0          67s
+pod/testapp-56fc9d74d8-gkbzk   1/1     Running   0          7s
+pod/testapp-56fc9d74d8-jt5g2   1/1     Running   0          2m7s
+pod/testapp-56fc9d74d8-p6s9x   1/1     Running   0          7s
+
+=== T+60s ===
+NAME                                          REFERENCE            TARGETS            MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   memory: 107%/80%   1         10        5          5m52s
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-56fc9d74d8-cbh7z   1/1     Running   0          3m20s
+pod/testapp-56fc9d74d8-cc98s   1/1     Running   0          97s
+pod/testapp-56fc9d74d8-gkbzk   1/1     Running   0          37s
+pod/testapp-56fc9d74d8-jt5g2   1/1     Running   0          2m37s
+pod/testapp-56fc9d74d8-p6s9x   1/1     Running   0          37s
+
+=== T+90s ===
+NAME                                          REFERENCE            TARGETS            MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   memory: 104%/80%   1         10        5          6m22s
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-56fc9d74d8-cbh7z   1/1     Running   0          3m50s
+pod/testapp-56fc9d74d8-cc98s   1/1     Running   0          2m7s
+pod/testapp-56fc9d74d8-gkbzk   1/1     Running   0          67s
+pod/testapp-56fc9d74d8-jt5g2   1/1     Running   0          3m7s
+pod/testapp-56fc9d74d8-p6s9x   1/1     Running   0          67s
+pod/testapp-56fc9d74d8-r2tff   1/1     Running   0          7s
+pod/testapp-56fc9d74d8-zdz74   1/1     Running   0          7s
+
+=== T+120s ===
+NAME                                          REFERENCE            TARGETS            MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   memory: 104%/80%   1         10        7          6m52s
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-56fc9d74d8-cbh7z   1/1     Running   0          4m20s
+pod/testapp-56fc9d74d8-cc98s   1/1     Running   0          2m37s
+pod/testapp-56fc9d74d8-gkbzk   1/1     Running   0          97s
+pod/testapp-56fc9d74d8-jt5g2   1/1     Running   0          3m37s
+pod/testapp-56fc9d74d8-p6s9x   1/1     Running   0          97s
+pod/testapp-56fc9d74d8-r2tff   1/1     Running   0          37s
+pod/testapp-56fc9d74d8-zdz74   1/1     Running   0          37s
+
+=== T+150s ===
+NAME                                          REFERENCE            TARGETS            MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   memory: 102%/80%   1         10        7          7m22s
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-56fc9d74d8-cbh7z   1/1     Running   0          4m50s
+pod/testapp-56fc9d74d8-cc98s   1/1     Running   0          3m7s
+pod/testapp-56fc9d74d8-gcr4f   1/1     Running   0          7s
+pod/testapp-56fc9d74d8-gkbzk   1/1     Running   0          2m7s
+pod/testapp-56fc9d74d8-jt5g2   1/1     Running   0          4m7s
+pod/testapp-56fc9d74d8-p6s9x   1/1     Running   0          2m7s
+pod/testapp-56fc9d74d8-r2tff   1/1     Running   0          67s
+pod/testapp-56fc9d74d8-zdz74   1/1     Running   0          67s
+pod/testapp-56fc9d74d8-zh4wp   1/1     Running   0          7s
+
+=== T+180s ===
+NAME                                          REFERENCE            TARGETS            MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   memory: 102%/80%   1         10        9          7m52s
+
+NAME                           READY   STATUS    RESTARTS     AGE
+pod/testapp-56fc9d74d8-cbh7z   1/1     Running   1 (8s ago)   5m20s
+pod/testapp-56fc9d74d8-cc98s   1/1     Running   0            3m37s
+pod/testapp-56fc9d74d8-gcr4f   1/1     Running   0            37s
+pod/testapp-56fc9d74d8-gkbzk   1/1     Running   0            2m37s
+pod/testapp-56fc9d74d8-jt5g2   1/1     Running   0            4m37s
+pod/testapp-56fc9d74d8-p6s9x   1/1     Running   0            2m37s
+pod/testapp-56fc9d74d8-r2tff   1/1     Running   0            97s
+pod/testapp-56fc9d74d8-zdz74   1/1     Running   0            97s
+pod/testapp-56fc9d74d8-zh4wp   1/1     Running   0            37s
+

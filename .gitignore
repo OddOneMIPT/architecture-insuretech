@@ -1,0 +1,9 @@
+# Local Python venv for Locust
+Task2/.venv/
+**/__pycache__/
+
+# Logs from kubectl/locust runs (oversized, не нужны в репо)
+*.tmp.log
+
+# macOS
+.DS_Store

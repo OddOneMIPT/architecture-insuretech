@@ -1,0 +1,16 @@
+# Патч deployment-а из part 1, применяемый в part 2.
+# В части 1 лимит памяти 30Mi был нужен ИМЕННО ДЛЯ ТОГО, чтобы HPA срабатывал по памяти.
+# Во второй части мы масштабируемся по RPS, и при той же нагрузке поды не должны OOM —
+# поэтому ослабляем лимит. Сам Deployment остаётся тем же.
+spec:
+  template:
+    spec:
+      containers:
+        - name: testapp
+          resources:
+            requests:
+              memory: "64Mi"
+              cpu: "50m"
+            limits:
+              memory: "128Mi"
+              cpu: "300m"

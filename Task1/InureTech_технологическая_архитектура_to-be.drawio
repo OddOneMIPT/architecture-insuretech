@@ -1,0 +1,207 @@
+<mxfile host="app.diagrams.net" agent="Claude">
+  <diagram name="to-be" id="task1-tobe">
+    <mxGraphModel dx="2037" dy="1373" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2400" pageHeight="1700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;fontSize=22;fontStyle=1;" value="InureTech — технологическая архитектура to-be" vertex="1">
+          <mxGeometry height="40" width="1000" x="700" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="user" parent="1" style="shape=mxgraph.kubernetes.icon2;prIcon=group;fillColor=#2875E2;strokeColor=#ffffff;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12;" value="Пользователь&#xa;(браузер / мобильный)" vertex="1">
+          <mxGeometry height="58" width="60" x="120" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="partners" parent="1" style="shape=mxgraph.kubernetes.icon2;prIcon=group;fillColor=#736782;strokeColor=#ffffff;verticalLabelPosition=bottom;verticalAlign=top;fontSize=12;" value="B2B-партнёры&#xa;(API consumers)" vertex="1">
+          <mxGeometry height="58" width="60" x="120" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="cdn" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE8B3;strokeColor=#B38A1A;fontSize=12;" value="Yandex Cloud CDN&#xa;(static + edge cache)" vertex="1">
+          <mxGeometry height="60" width="180" x="320" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="apigw" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE8B3;strokeColor=#B38A1A;fontSize=12;" value="API Gateway / Rate Limiter&#xa;(см. Task 6)" vertex="1">
+          <mxGeometry height="60" width="180" x="320" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="dns" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=12;fontStyle=1;" value="Yandex Cloud DNS&#xa;Geo + Health-Check failover&#xa;(TTL 30s)" vertex="1">
+          <mxGeometry height="80" width="220" x="640" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="az-a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E3EBFF;strokeColor=#5282FF;dashed=0;verticalAlign=top;fontSize=16;fontStyle=1;" value="Зона доступности A (основная)" vertex="1">
+          <mxGeometry height="1100" width="600" x="1000" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="az-b" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFF2E3;strokeColor=#FF7B42;dashed=0;verticalAlign=top;fontSize=16;fontStyle=1;" value="Зона доступности B (резервная)" vertex="1">
+          <mxGeometry height="1100" width="600" x="1680" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="alb-a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE8B3;strokeColor=#B38A1A;fontSize=12;" value="L7 ALB (AZ-A)&#xa;health-check upstream каждые 10s" vertex="1">
+          <mxGeometry height="70" width="280" x="1080" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="alb-b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE8B3;strokeColor=#B38A1A;fontSize=12;" value="L7 ALB (AZ-B)&#xa;health-check upstream каждые 10s" vertex="1">
+          <mxGeometry height="70" width="280" x="1760" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="k8s-a" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#326CE5;strokeWidth=2;verticalAlign=top;fontSize=13;fontStyle=1;" value="Kubernetes cluster A&#xa;(независимый, не растянутый)" vertex="1">
+          <mxGeometry height="680" width="520" x="1040" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="k8s-b" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#326CE5;strokeWidth=2;verticalAlign=top;fontSize=13;fontStyle=1;" value="Kubernetes cluster B&#xa;(независимый, не растянутый)" vertex="1">
+          <mxGeometry height="680" width="520" x="1720" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="ca-a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="core-app&#xa;(N подов, HPA)" vertex="1">
+          <mxGeometry height="60" width="200" x="1080" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ci-a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="client-info" vertex="1">
+          <mxGeometry height="60" width="200" x="1310" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ipa-a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="ins-product-aggregator" vertex="1">
+          <mxGeometry height="60" width="200" x="1080" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ics-a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="ins-comp-settlement" vertex="1">
+          <mxGeometry height="60" width="200" x="1310" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="probes-a" parent="1" style="text;html=1;fontSize=11;fontStyle=2;fontColor=#666;" value="liveness / readiness / startup probes на каждом поде" vertex="1">
+          <mxGeometry height="20" width="430" x="1080" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="ca-b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="core-app&#xa;(N подов, HPA)" vertex="1">
+          <mxGeometry height="60" width="200" x="1760" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ci-b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="client-info" vertex="1">
+          <mxGeometry height="60" width="200" x="1990" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="ipa-b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="ins-product-aggregator" vertex="1">
+          <mxGeometry height="60" width="200" x="1760" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="ics-b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="ins-comp-settlement" vertex="1">
+          <mxGeometry height="60" width="200" x="1990" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="probes-b" parent="1" style="text;html=1;fontSize=11;fontStyle=2;fontColor=#666;" value="liveness / readiness / startup probes на каждом поде" vertex="1">
+          <mxGeometry height="20" width="430" x="1760" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-a" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E08E45;strokeColor=#B36A2A;fontColor=#fff;fontSize=12;fontStyle=1;" value="Kafka (AZ-A)" vertex="1">
+          <mxGeometry height="60" width="430" x="1080" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-b" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E08E45;strokeColor=#B36A2A;fontColor=#fff;fontSize=12;fontStyle=1;" value="Kafka (AZ-B)" vertex="1">
+          <mxGeometry height="60" width="430" x="1760" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="pg-master" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;fontStyle=1;" value="PostgreSQL MASTER&#xa;(Patroni-managed)" vertex="1">
+          <mxGeometry height="100" width="200" x="1080" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="pg-sync" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="PostgreSQL sync replica&#xa;(synchronous_commit=remote_apply)" vertex="1">
+          <mxGeometry height="100" width="200" x="1310" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="pg-async" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#23A2D9;strokeColor=#0E7DAD;fontColor=#fff;fontSize=12;" value="PostgreSQL async replica&#xa;(promote-кандидат)" vertex="1">
+          <mxGeometry height="100" width="200" x="1760" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="mirrormaker" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFE8B3;strokeColor=#B36A2A;dashed=1;fontSize=11;" value="Kafka MirrorMaker 2&#xa;(cross-AZ replication)" vertex="1">
+          <mxGeometry height="50" width="140" x="1570" y="565" as="geometry" />
+        </mxCell>
+        <mxCell id="etcd" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D5E8D4;strokeColor=#82B366;fontSize=11;" value="etcd cluster&#xa;(Patroni DCS — 3+ ноды, в 2 АЗ)" vertex="1">
+          <mxGeometry height="80" width="200" x="1990" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="repl-sync" edge="1" parent="1" source="pg-master" style="endArrow=classic;html=1;strokeColor=#2E7D32;strokeWidth=2;" target="pg-sync">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="repl-sync-l" parent="1" style="text;html=1;fontSize=10;fontColor=#2E7D32;" value="sync streaming&#xa;RPO≈0 в AZ" vertex="1">
+          <mxGeometry height="34" width="120" x="1260" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="repl-async" edge="1" parent="1" source="pg-master" style="endArrow=classic;html=1;strokeColor=#E65100;strokeWidth=2;dashed=1;" target="pg-async">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1270" y="830" />
+              <mxPoint x="1860" y="830" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="repl-async-l" parent="1" style="text;html=1;fontSize=10;fontColor=#E65100;" value="async streaming&#xa;cross-AZ, lag ~&lt;15min" vertex="1">
+          <mxGeometry height="34" width="170" x="1740" y="836" as="geometry" />
+        </mxCell>
+        <mxCell id="object-storage" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D4E1F5;strokeColor=#5282FF;fontSize=12;fontStyle=1;" value="Yandex Object Storage&#xa;(гео-распределённое)&#xa;WAL-archive каждые 5 мин + pgBackRest daily/hourly" vertex="1">
+          <mxGeometry height="120" width="270" x="670" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="wal-arrow" edge="1" parent="1" source="pg-master" style="endArrow=classic;html=1;strokeColor=#5282FF;strokeWidth=2;" target="object-storage">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wal-l" parent="1" style="text;html=1;fontSize=10;fontColor=#1A237E;" value="archive_timeout=300s&#xa;→ RPO≤15min при потере обеих АЗ" vertex="1">
+          <mxGeometry height="34" width="220" x="860" y="766" as="geometry" />
+        </mxCell>
+        <mxCell id="obs" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FCE4EC;strokeColor=#C2185B;fontSize=12;fontStyle=1;" value="Observability (Prometheus + Grafana + Alertmanager + Loki)&#xa;Метрики, логи, алерты — узнаём о проблемах ДО пользователей" vertex="1">
+          <mxGeometry height="60" width="1200" x="1040" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="hc-dns-alba" edge="1" parent="1" source="dns" style="endArrow=classic;html=1;strokeColor=#82B366;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="alb-a">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="215" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hc-dns-albb" edge="1" parent="1" source="dns" style="endArrow=classic;html=1;strokeColor=#82B366;strokeWidth=2;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="alb-b">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="90" />
+              <mxPoint x="1620" y="90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hc-l" parent="1" style="text;html=1;fontSize=10;fontColor=#2E7D32;" value="DNS health-check&#xa;(HTTPS GET /health, каждые 10s)" vertex="1">
+          <mxGeometry height="34" width="260" x="640" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="alb-cl-a" edge="1" parent="1" source="alb-a" style="endArrow=classic;html=1;strokeColor=#82B366;" target="ca-a">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="alb-cl-b" edge="1" parent="1" source="alb-b" style="endArrow=classic;html=1;strokeColor=#82B366;" target="ca-b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u-cdn" edge="1" parent="1" source="user" style="endArrow=classic;html=1;" target="cdn">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cdn-dns" edge="1" parent="1" source="cdn" style="endArrow=classic;html=1;" target="dns">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="p-gw" edge="1" parent="1" source="partners" style="endArrow=classic;html=1;" target="apigw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="gw-dns" edge="1" parent="1" source="apigw" style="endArrow=classic;html=1;" target="dns">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="app-pg" edge="1" parent="1" source="ca-a" style="endArrow=classic;html=1;strokeColor=#0E7DAD;" target="pg-master">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1060" y="370" />
+              <mxPoint x="1060" y="670" />
+              <mxPoint x="1180" y="670" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app-pg-l" parent="1" style="text;html=1;fontSize=10;fontColor=#0E7DAD;" value="write → MASTER (single writer)" vertex="1">
+          <mxGeometry height="20" width="180" x="1070" y="646" as="geometry" />
+        </mxCell>
+        <mxCell id="appb-pg" edge="1" parent="1" source="ca-b" style="endArrow=classic;html=1;strokeColor=#0E7DAD;dashed=1;" target="pg-master">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1640" y="370" />
+              <mxPoint x="1640" y="870" />
+              <mxPoint x="1180" y="870" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="appb-pg-l" parent="1" style="text;html=1;fontSize=10;fontColor=#0E7DAD;" value="write (через&amp;nbsp;&lt;div&gt;VPN/cross-AZ link)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="20" width="90" x="1350" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-mm-a" edge="1" parent="1" source="kafka-a" style="endArrow=classic;html=1;strokeColor=#B36A2A;dashed=1;" target="mirrormaker">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-mm-b" edge="1" parent="1" source="mirrormaker" style="endArrow=classic;html=1;strokeColor=#B36A2A;dashed=1;" target="kafka-b">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="why-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#FFFCEF;strokeColor=#CCB855;fontSize=11;" value="&lt;b&gt;Почему независимые кластеры Kubernetes, а не растянутый:&lt;/b&gt;&lt;br&gt;• растянутый кластер имеет общий etcd-кворум — partition между АЗ ломает оба;&lt;br&gt;• изоляция отказов: проблема в кластере A не аффектит B (canary-роллауты);&lt;br&gt;• общий GitOps (ArgoCD) катит одинаковые манифесты в оба;&lt;br&gt;• ниже сложность сетевой связности (не нужен общий L2/overlay между АЗ)." vertex="1">
+          <mxGeometry height="130" width="460" x="60" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="why-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#FFFCEF;strokeColor=#CCB855;fontSize=11;" value="&lt;b&gt;Failover-стратегия (клиент ↔ приложение):&lt;/b&gt;&#xa;• Active-Active по чтению: DNS round-robin + health-check, при падении АЗ ответ за ~30s исключает её IP;&#xa;• Active-Passive по записи: только мастер в AZ-A принимает write; при падении AZ-A Patroni promote async-replica в AZ-B, DNS переключает запись.&#xa;Итог: RTO ≈ 5–10 мин (DNS+promote) ≤ 45 мин; RPO ≤ 15 мин обеспечивается WAL-archive каждые 5 мин." vertex="1">
+          <mxGeometry height="160" width="460" x="60" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="why-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#FFFCEF;strokeColor=#CCB855;fontSize=11;" value="&lt;b&gt;Шардинг БД — НЕ применяем.&lt;/b&gt; 50 GB укладывается в один инстанс PostgreSQL с большим запасом. Шардинг добавил бы операционную сложность без выигрыша. Вместо него: вертикальный апскейл мастера, read-replica для отчётов, партиционирование &lt;tt&gt;policies&lt;/tt&gt; по дате внутри одного инстанса." vertex="1">
+          <mxGeometry height="120" width="460" x="60" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="why-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#FFFCEF;strokeColor=#CCB855;fontSize=11;" value="&lt;b&gt;Стратегия масштабирования:&lt;/b&gt; горизонтальная для stateless-сервисов (HPA в Kubernetes — см. Task 2). Лимиты ресурсов на pod, ноды k8s масштабируются Cluster Autoscaler в каждой АЗ. Вертикальное масштабирование — только для БД-мастера." vertex="1">
+          <mxGeometry height="100" width="460" x="60" y="970" as="geometry" />
+        </mxCell>
+        <mxCell id="slo" parent="1" style="rounded=1;whiteSpace=wrap;html=1;align=left;fillColor=#E8F5E9;strokeColor=#388E3C;fontSize=12;fontStyle=0;" value="&lt;b&gt;Целевые SLO:&lt;/b&gt;&#xa;• Доступность 99,9%&#xa;• RTO ≤ 45 мин&#xa;• RPO ≤ 15 мин&#xa;• Равное время загрузки страниц для всех регионов РФ (CDN)" vertex="1">
+          <mxGeometry height="120" width="460" x="60" y="1100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,46 @@
+Name:                                  testapp
+Namespace:                             insuretech-task2
+Labels:                                <none>
+Annotations:                           <none>
+CreationTimestamp:                     Tue, 12 May 2026 11:48:37 +0400
+Reference:                             Deployment/testapp
+Metrics:                               ( current / target )
+  "http_requests_per_second" on pods:  8599m / 10
+Min replicas:                          1
+Max replicas:                          10
+Behavior:
+  Scale Up:
+    Stabilization Window: 0 seconds
+    Select Policy: Max
+    Policies:
+      - Type: Percent  Value: 100  Period: 15 seconds
+      - Type: Pods     Value: 2    Period: 15 seconds
+  Scale Down:
+    Stabilization Window: 120 seconds
+    Select Policy: Max
+    Policies:
+      - Type: Percent  Value: 50  Period: 60 seconds
+Deployment pods:       5 current / 5 desired
+Conditions:
+  Type            Status  Reason              Message
+  ----            ------  ------              -------
+  AbleToScale     True    ReadyForNewScale    recommended size matches current size
+  ScalingActive   True    ValidMetricFound    the HPA was able to successfully calculate a replica count from pods metric http_requests_per_second
+  ScalingLimited  False   DesiredWithinRange  the desired count is within the acceptable range
+Events:
+  Type     Reason                        Age                    From                       Message
+  ----     ------                        ----                   ----                       -------
+  Warning  FailedGetResourceMetric       14m (x12 over 17m)     horizontal-pod-autoscaler  failed to get memory utilization: unable to get metrics for resource memory: no metrics returned from resource metrics API
+  Warning  FailedComputeMetricsReplicas  14m (x12 over 17m)     horizontal-pod-autoscaler  invalid metrics (1 invalid out of 1), first error is: failed to get memory resource metric value: failed to get memory utilization: unable to get metrics for resource memory: no metrics returned from resource metrics API
+  Normal   SuccessfulRescale             14m                    horizontal-pod-autoscaler  New size: 2; reason: memory resource utilization (percentage of request) above target
+  Normal   SuccessfulRescale             13m                    horizontal-pod-autoscaler  New size: 3; reason: memory resource utilization (percentage of request) above target
+  Normal   SuccessfulRescale             12m                    horizontal-pod-autoscaler  New size: 5; reason: memory resource utilization (percentage of request) above target
+  Normal   SuccessfulRescale             11m                    horizontal-pod-autoscaler  New size: 7; reason: memory resource utilization (percentage of request) above target
+  Normal   SuccessfulRescale             10m                    horizontal-pod-autoscaler  New size: 9; reason: memory resource utilization (percentage of request) above target
+  Normal   SuccessfulRescale             9m33s                  horizontal-pod-autoscaler  New size: 10; reason: memory resource utilization (percentage of request) above target
+  Normal   SuccessfulRescale             6m48s                  horizontal-pod-autoscaler  New size: 5; reason: All metrics below target
+  Normal   SuccessfulRescale             5m48s                  horizontal-pod-autoscaler  New size: 2; reason: All metrics below target
+  Normal   SuccessfulRescale             4m47s                  horizontal-pod-autoscaler  New size: 1; reason: All metrics below target
+  Warning  FailedGetPodsMetric           4m32s                  horizontal-pod-autoscaler  unable to get metric http_requests_per_second: no metrics returned from custom metrics API
+  Warning  FailedComputeMetricsReplicas  4m32s                  horizontal-pod-autoscaler  invalid metrics (1 invalid out of 1), first error is: failed to get pods metric value: unable to get metric http_requests_per_second: no metrics returned from custom metrics API
+  Normal   SuccessfulRescale             3m17s (x3 over 3m47s)  horizontal-pod-autoscaler  (combined from similar events): New size: 5; reason: pods metric http_requests_per_second above target

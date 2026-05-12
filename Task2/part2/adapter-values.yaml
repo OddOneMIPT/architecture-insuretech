@@ -1,0 +1,22 @@
+# Values для prometheus-adapter:
+# - указываем, где живёт Prometheus от kube-prometheus-stack
+# - регистрируем кастомное правило: rate(http_requests_total[1m]) → http_requests_per_second,
+#   нормированное на под. На основе этой метрики HPA будет масштабировать testapp.
+
+prometheus:
+  url: http://kps-kube-prometheus-stack-prometheus.monitoring.svc
+  port: 9090
+
+rules:
+  default: false
+  custom:
+    - seriesQuery: 'http_requests_total{namespace!="",pod!=""}'
+      resources:
+        overrides:
+          namespace: { resource: "namespace" }
+          pod: { resource: "pod" }
+      name:
+        matches: "^(.*)_total$"
+        as: "${1}_per_second"
+      # rate за 1 минуту: количество запросов в секунду в среднем по поду.
+      metricsQuery: 'sum(rate(<<.Series>>{<<.LabelMatchers>>}[1m])) by (<<.GroupBy>>)'

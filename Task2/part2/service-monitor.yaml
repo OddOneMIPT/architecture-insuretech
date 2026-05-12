@@ -1,0 +1,21 @@
+# Сообщает kube-prometheus-stack, что нужно скрейпить /metrics с подов сервиса testapp
+# в namespace insuretech-task2. Лейбл-селектор по `app=testapp` совпадает с Service из part 1.
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: testapp
+  namespace: insuretech-task2
+  labels:
+    release: kps   # имя helm release-а kube-prometheus-stack
+spec:
+  namespaceSelector:
+    matchNames:
+      - insuretech-task2
+  selector:
+    matchLabels:
+      app: testapp
+  endpoints:
+    - port: http
+      path: /metrics
+      interval: 5s
+      scrapeTimeout: 4s

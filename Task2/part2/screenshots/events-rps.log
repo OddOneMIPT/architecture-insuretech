@@ -1,0 +1,144 @@
+LAST SEEN   TYPE      REASON                         OBJECT                            MESSAGE
+17m         Normal    SuccessfulCreate               replicaset/testapp-5cb7588fc4     Created pod: testapp-5cb7588fc4-tnhns
+17m         Normal    ScalingReplicaSet              deployment/testapp                Scaled up replica set testapp-5cb7588fc4 from 0 to 1
+17m         Normal    Scheduled                      pod/testapp-5cb7588fc4-tnhns      Successfully assigned insuretech-task2/testapp-5cb7588fc4-tnhns to minikube
+17m         Normal    Pulling                        pod/testapp-5cb7588fc4-tnhns      Pulling image "stefanprodan/podinfo:6.5.4"
+17m         Normal    Pulled                         pod/testapp-5cb7588fc4-tnhns      Successfully pulled image "stefanprodan/podinfo:6.5.4" in 7.826s (7.826s including waiting). Image size: 75449404 bytes.
+16m         Normal    Created                        pod/testapp-5cb7588fc4-tnhns      Container created
+16m         Warning   Failed                         pod/testapp-5cb7588fc4-tnhns      Error: failed to start container "testapp": Error response from daemon: failed to create task for container: failed to create shim task: OCI runtime create failed: runc create failed: unable to start container process: error during container init: exec: "--port=8080": executable file not found in $PATH
+16m         Normal    Pulled                         pod/testapp-5cb7588fc4-tnhns      Container image "stefanprodan/podinfo:6.5.4" already present on machine and can be accessed by the pod
+15m         Warning   BackOff                        pod/testapp-5cb7588fc4-tnhns      Back-off restarting failed container testapp in pod testapp-5cb7588fc4-tnhns_insuretech-task2(0e628a93-dc49-417d-ac38-392c06262b20)
+15m         Normal    Scheduled                      pod/testapp-56fc9d74d8-cbh7z      Successfully assigned insuretech-task2/testapp-56fc9d74d8-cbh7z to minikube
+15m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-cbh7z
+15m         Normal    ScalingReplicaSet              deployment/testapp                Scaled up replica set testapp-56fc9d74d8 from 0 to 1
+15m         Normal    ScalingReplicaSet              deployment/testapp                Scaled down replica set testapp-5cb7588fc4 from 1 to 0
+15m         Normal    SuccessfulDelete               replicaset/testapp-5cb7588fc4     Deleted pod: testapp-5cb7588fc4-tnhns
+14m         Warning   FailedGetResourceMetric        horizontalpodautoscaler/testapp   failed to get memory utilization: unable to get metrics for resource memory: no metrics returned from resource metrics API
+14m         Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/testapp   invalid metrics (1 invalid out of 1), first error is: failed to get memory resource metric value: failed to get memory utilization: unable to get metrics for resource memory: no metrics returned from resource metrics API
+14m         Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 2; reason: memory resource utilization (percentage of request) above target
+14m         Normal    ScalingReplicaSet              deployment/testapp                Scaled up replica set testapp-56fc9d74d8 from 1 to 2
+14m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-jt5g2
+14m         Normal    Scheduled                      pod/testapp-56fc9d74d8-jt5g2      Successfully assigned insuretech-task2/testapp-56fc9d74d8-jt5g2 to minikube
+13m         Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 3; reason: memory resource utilization (percentage of request) above target
+13m         Normal    Scheduled                      pod/testapp-56fc9d74d8-cc98s      Successfully assigned insuretech-task2/testapp-56fc9d74d8-cc98s to minikube
+13m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-cc98s
+13m         Normal    ScalingReplicaSet              deployment/testapp                Scaled up replica set testapp-56fc9d74d8 from 2 to 3
+12m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-p6s9x
+12m         Normal    Scheduled                      pod/testapp-56fc9d74d8-p6s9x      Successfully assigned insuretech-task2/testapp-56fc9d74d8-p6s9x to minikube
+12m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-gkbzk
+12m         Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 5; reason: memory resource utilization (percentage of request) above target
+12m         Normal    ScalingReplicaSet              deployment/testapp                Scaled up replica set testapp-56fc9d74d8 from 3 to 5
+12m         Normal    Scheduled                      pod/testapp-56fc9d74d8-gkbzk      Successfully assigned insuretech-task2/testapp-56fc9d74d8-gkbzk to minikube
+12m         Warning   Unhealthy                      pod/testapp-56fc9d74d8-p6s9x      Readiness probe failed: Get "http://10.244.0.40:8080/": dial tcp 10.244.0.40:8080: connect: connection refused
+12m         Warning   Unhealthy                      pod/testapp-56fc9d74d8-gkbzk      Readiness probe failed: Get "http://10.244.0.39:8080/": dial tcp 10.244.0.39:8080: connect: connection refused
+11m         Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 7; reason: memory resource utilization (percentage of request) above target
+11m         Normal    ScalingReplicaSet              deployment/testapp                Scaled up replica set testapp-56fc9d74d8 from 5 to 7
+11m         Normal    Scheduled                      pod/testapp-56fc9d74d8-zdz74      Successfully assigned insuretech-task2/testapp-56fc9d74d8-zdz74 to minikube
+11m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-zdz74
+11m         Normal    Scheduled                      pod/testapp-56fc9d74d8-r2tff      Successfully assigned insuretech-task2/testapp-56fc9d74d8-r2tff to minikube
+11m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-r2tff
+10m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-gcr4f
+10m         Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     Created pod: testapp-56fc9d74d8-zh4wp
+10m         Normal    Scheduled                      pod/testapp-56fc9d74d8-zh4wp      Successfully assigned insuretech-task2/testapp-56fc9d74d8-zh4wp to minikube
+10m         Normal    Scheduled                      pod/testapp-56fc9d74d8-gcr4f      Successfully assigned insuretech-task2/testapp-56fc9d74d8-gcr4f to minikube
+10m         Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 9; reason: memory resource utilization (percentage of request) above target
+10m         Normal    ScalingReplicaSet              deployment/testapp                Scaled up replica set testapp-56fc9d74d8 from 7 to 9
+10m         Warning   Unhealthy                      pod/testapp-56fc9d74d8-gcr4f      Readiness probe failed: Get "http://10.244.0.50:8080/": dial tcp 10.244.0.50:8080: connect: connection refused
+9m33s       Normal    ScalingReplicaSet              deployment/testapp                Scaled up replica set testapp-56fc9d74d8 from 9 to 10
+9m33s       Normal    Scheduled                      pod/testapp-56fc9d74d8-rtmld      Successfully assigned insuretech-task2/testapp-56fc9d74d8-rtmld to minikube
+9m33s       Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 10; reason: memory resource utilization (percentage of request) above target
+9m33s       Normal    SuccessfulCreate               replicaset/testapp-56fc9d74d8     (combined from similar events): Created pod: testapp-56fc9d74d8-rtmld
+8m35s       Normal    Created                        pod/testapp-56fc9d74d8-gkbzk      Container created
+8m35s       Normal    Started                        pod/testapp-56fc9d74d8-gkbzk      Container started
+8m35s       Normal    Pulled                         pod/testapp-56fc9d74d8-gkbzk      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+8m23s       Normal    Created                        pod/testapp-56fc9d74d8-cbh7z      Container created
+8m23s       Normal    Pulled                         pod/testapp-56fc9d74d8-cbh7z      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+8m23s       Normal    Started                        pod/testapp-56fc9d74d8-cbh7z      Container started
+7m39s       Normal    Pulled                         pod/testapp-56fc9d74d8-zdz74      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+7m39s       Normal    Created                        pod/testapp-56fc9d74d8-zdz74      Container created
+7m39s       Normal    Started                        pod/testapp-56fc9d74d8-zdz74      Container started
+7m33s       Warning   BackOff                        pod/testapp-56fc9d74d8-zh4wp      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-zh4wp_insuretech-task2(06f7241b-3371-42d4-9789-3620f5fcffcd)
+7m29s       Normal    Started                        pod/testapp-56fc9d74d8-zh4wp      Container started
+7m29s       Normal    Created                        pod/testapp-56fc9d74d8-zh4wp      Container created
+7m29s       Normal    Pulled                         pod/testapp-56fc9d74d8-zh4wp      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+7m23s       Warning   BackOff                        pod/testapp-56fc9d74d8-r2tff      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-r2tff_insuretech-task2(ee18aa6f-d2a9-4a51-aa82-694bc1a0a0be)
+7m18s       Normal    Pulled                         pod/testapp-56fc9d74d8-r2tff      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+7m18s       Normal    Created                        pod/testapp-56fc9d74d8-r2tff      Container created
+7m18s       Normal    Started                        pod/testapp-56fc9d74d8-r2tff      Container started
+7m13s       Warning   Unhealthy                      pod/testapp-56fc9d74d8-p6s9x      Liveness probe failed: Get "http://10.244.0.40:8080/": dial tcp 10.244.0.40:8080: connect: connection refused
+7m11s       Warning   BackOff                        pod/testapp-56fc9d74d8-p6s9x      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-p6s9x_insuretech-task2(b34e1215-0706-4eae-8f1a-6e62318e0c8a)
+7m3s        Normal    Created                        pod/testapp-56fc9d74d8-p6s9x      Container created
+7m3s        Normal    Started                        pod/testapp-56fc9d74d8-p6s9x      Container started
+7m3s        Normal    Pulled                         pod/testapp-56fc9d74d8-p6s9x      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+6m55s       Warning   BackOff                        pod/testapp-56fc9d74d8-cbh7z      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-cbh7z_insuretech-task2(7e880a8c-1e63-45e9-82c8-4c72b42d23ef)
+6m48s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-r2tff
+6m48s       Normal    Killing                        pod/testapp-56fc9d74d8-zdz74      Stopping container testapp
+6m48s       Normal    Killing                        pod/testapp-56fc9d74d8-zh4wp      Stopping container testapp
+6m48s       Warning   Unhealthy                      pod/testapp-56fc9d74d8-zh4wp      Readiness probe failed: Get "http://10.244.0.49:8080/": dial tcp 10.244.0.49:8080: connect: connection refused
+6m48s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-zh4wp
+6m48s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-p6s9x
+6m48s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-cbh7z
+6m48s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-zdz74
+6m48s       Normal    Killing                        pod/testapp-56fc9d74d8-p6s9x      Stopping container testapp
+6m48s       Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 5; reason: All metrics below target
+6m48s       Normal    Killing                        pod/testapp-56fc9d74d8-r2tff      Stopping container testapp
+6m47s       Warning   Unhealthy                      pod/testapp-56fc9d74d8-r2tff      Readiness probe failed: Get "http://10.244.0.47:8080/": dial tcp 10.244.0.47:8080: connect: connection refused
+6m12s       Warning   BackOff                        pod/testapp-56fc9d74d8-rtmld      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-rtmld_insuretech-task2(3c215736-f616-465e-8df3-1bd2b6cbe25d)
+6m3s        Normal    Created                        pod/testapp-56fc9d74d8-rtmld      Container created
+6m3s        Normal    Pulled                         pod/testapp-56fc9d74d8-rtmld      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+6m3s        Warning   BackOff                        pod/testapp-56fc9d74d8-jt5g2      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-jt5g2_insuretech-task2(dd897e93-2bb8-4c1b-a6ff-520b79e4fbd8)
+6m3s        Normal    Started                        pod/testapp-56fc9d74d8-rtmld      Container started
+5m59s       Normal    Started                        pod/testapp-56fc9d74d8-jt5g2      Container started
+5m59s       Normal    Created                        pod/testapp-56fc9d74d8-jt5g2      Container created
+5m59s       Normal    Pulled                         pod/testapp-56fc9d74d8-jt5g2      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+5m52s       Warning   BackOff                        pod/testapp-56fc9d74d8-gkbzk      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-gkbzk_insuretech-task2(786e1d41-5465-4330-9dbf-3d9d134809f8)
+5m48s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-gkbzk
+5m48s       Normal    Killing                        pod/testapp-56fc9d74d8-rtmld      Stopping container testapp
+5m48s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-rtmld
+5m48s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-jt5g2
+5m48s       Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 2; reason: All metrics below target
+5m48s       Warning   Unhealthy                      pod/testapp-56fc9d74d8-jt5g2      Readiness probe failed: Get "http://10.244.0.37:8080/": dial tcp 10.244.0.37:8080: connect: connection refused
+5m48s       Normal    Killing                        pod/testapp-56fc9d74d8-jt5g2      Stopping container testapp
+5m43s       Warning   Unhealthy                      pod/testapp-56fc9d74d8-gcr4f      Liveness probe failed: Get "http://10.244.0.50:8080/": dial tcp 10.244.0.50:8080: connect: connection refused
+5m43s       Warning   BackOff                        pod/testapp-56fc9d74d8-cc98s      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-cc98s_insuretech-task2(14be0919-4625-4d62-baa0-66b02cd74114)
+5m34s       Normal    Pulled                         pod/testapp-56fc9d74d8-cc98s      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+5m34s       Normal    Started                        pod/testapp-56fc9d74d8-cc98s      Container started
+5m34s       Normal    Created                        pod/testapp-56fc9d74d8-cc98s      Container created
+5m33s       Warning   BackOff                        pod/testapp-56fc9d74d8-gcr4f      Back-off restarting failed container testapp in pod testapp-56fc9d74d8-gcr4f_insuretech-task2(470dcb6f-4441-4141-81e7-b901a5bfd94b)
+5m22s       Normal    Pulled                         pod/testapp-56fc9d74d8-gcr4f      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+5m22s       Normal    Started                        pod/testapp-56fc9d74d8-gcr4f      Container started
+5m22s       Normal    Created                        pod/testapp-56fc9d74d8-gcr4f      Container created
+4m47s       Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   New size: 1; reason: All metrics below target
+4m47s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     Deleted pod: testapp-56fc9d74d8-gcr4f
+4m47s       Normal    Killing                        pod/testapp-56fc9d74d8-gcr4f      Stopping container testapp
+4m46s       Normal    SuccessfulCreate               replicaset/testapp-59fc97464b     Created pod: testapp-59fc97464b-gbxwz
+4m46s       Normal    Scheduled                      pod/testapp-59fc97464b-gbxwz      Successfully assigned insuretech-task2/testapp-59fc97464b-gbxwz to minikube
+4m45s       Normal    Started                        pod/testapp-59fc97464b-gbxwz      Container started
+4m45s       Normal    Created                        pod/testapp-59fc97464b-gbxwz      Container created
+4m45s       Normal    Pulled                         pod/testapp-59fc97464b-gbxwz      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+4m44s       Normal    SuccessfulDelete               replicaset/testapp-56fc9d74d8     (combined from similar events): Deleted pod: testapp-56fc9d74d8-cc98s
+4m44s       Normal    Killing                        pod/testapp-56fc9d74d8-cc98s      Stopping container testapp
+4m32s       Warning   FailedComputeMetricsReplicas   horizontalpodautoscaler/testapp   invalid metrics (1 invalid out of 1), first error is: failed to get pods metric value: unable to get metric http_requests_per_second: no metrics returned from custom metrics API
+4m32s       Warning   FailedGetPodsMetric            horizontalpodautoscaler/testapp   unable to get metric http_requests_per_second: no metrics returned from custom metrics API
+3m47s       Normal    Created                        pod/testapp-59fc97464b-9gtzf      Container created
+3m47s       Normal    SuccessfulCreate               replicaset/testapp-59fc97464b     Created pod: testapp-59fc97464b-9gtzf
+3m47s       Normal    Scheduled                      pod/testapp-59fc97464b-9gtzf      Successfully assigned insuretech-task2/testapp-59fc97464b-9gtzf to minikube
+3m47s       Normal    Pulled                         pod/testapp-59fc97464b-9gtzf      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+3m47s       Normal    Started                        pod/testapp-59fc97464b-9gtzf      Container started
+3m32s       Normal    Pulled                         pod/testapp-59fc97464b-2hgsh      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+3m32s       Normal    Created                        pod/testapp-59fc97464b-2hgsh      Container created
+3m32s       Normal    SuccessfulCreate               replicaset/testapp-59fc97464b     Created pod: testapp-59fc97464b-7wj7w
+3m32s       Normal    Started                        pod/testapp-59fc97464b-7wj7w      Container started
+3m32s       Normal    SuccessfulCreate               replicaset/testapp-59fc97464b     Created pod: testapp-59fc97464b-2hgsh
+3m32s       Normal    Created                        pod/testapp-59fc97464b-7wj7w      Container created
+3m32s       Normal    Pulled                         pod/testapp-59fc97464b-7wj7w      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+3m32s       Normal    Scheduled                      pod/testapp-59fc97464b-7wj7w      Successfully assigned insuretech-task2/testapp-59fc97464b-7wj7w to minikube
+3m32s       Normal    Started                        pod/testapp-59fc97464b-2hgsh      Container started
+3m32s       Normal    Scheduled                      pod/testapp-59fc97464b-2hgsh      Successfully assigned insuretech-task2/testapp-59fc97464b-2hgsh to minikube
+3m17s       Normal    SuccessfulCreate               replicaset/testapp-59fc97464b     Created pod: testapp-59fc97464b-dmrwf
+3m17s       Normal    ScalingReplicaSet              deployment/testapp                (combined from similar events): Scaled up replica set testapp-59fc97464b from 4 to 5
+3m17s       Normal    Scheduled                      pod/testapp-59fc97464b-dmrwf      Successfully assigned insuretech-task2/testapp-59fc97464b-dmrwf to minikube
+3m17s       Normal    Started                        pod/testapp-59fc97464b-dmrwf      Container started
+3m17s       Normal    Created                        pod/testapp-59fc97464b-dmrwf      Container created
+3m17s       Normal    Pulled                         pod/testapp-59fc97464b-dmrwf      Container image "scaletestapp:practicum" already present on machine and can be accessed by the pod
+3m17s       Normal    SuccessfulRescale              horizontalpodautoscaler/testapp   (combined from similar events): New size: 5; reason: pods metric http_requests_per_second above target
