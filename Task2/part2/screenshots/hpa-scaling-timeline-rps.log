@@ -1,0 +1,92 @@
+=== T+0s ===
+NAME                                          REFERENCE            TARGETS   MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   139m/10   1         10        1          13m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          34s
+
+=== T+30s ===
+NAME                                          REFERENCE            TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   19563m/10   1         10        1          14m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-9gtzf   1/1     Running   0          5s
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          64s
+
+=== T+60s ===
+NAME                                          REFERENCE            TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   11656m/10   1         10        4          14m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-2hgsh   1/1     Running   0          20s
+pod/testapp-59fc97464b-7wj7w   1/1     Running   0          20s
+pod/testapp-59fc97464b-9gtzf   1/1     Running   0          35s
+pod/testapp-59fc97464b-dmrwf   1/1     Running   0          5s
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          94s
+
+=== T+90s ===
+NAME                                          REFERENCE            TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   10192m/10   1         10        5          15m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-2hgsh   1/1     Running   0          50s
+pod/testapp-59fc97464b-7wj7w   1/1     Running   0          50s
+pod/testapp-59fc97464b-9gtzf   1/1     Running   0          65s
+pod/testapp-59fc97464b-dmrwf   1/1     Running   0          35s
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          2m4s
+
+=== T+120s ===
+NAME                                          REFERENCE            TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   10246m/10   1         10        5          15m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-2hgsh   1/1     Running   0          80s
+pod/testapp-59fc97464b-7wj7w   1/1     Running   0          80s
+pod/testapp-59fc97464b-9gtzf   1/1     Running   0          95s
+pod/testapp-59fc97464b-dmrwf   1/1     Running   0          65s
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          2m34s
+
+=== T+150s ===
+NAME                                          REFERENCE            TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   10250m/10   1         10        5          16m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-2hgsh   1/1     Running   0          110s
+pod/testapp-59fc97464b-7wj7w   1/1     Running   0          110s
+pod/testapp-59fc97464b-9gtzf   1/1     Running   0          2m5s
+pod/testapp-59fc97464b-dmrwf   1/1     Running   0          95s
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          3m4s
+
+=== T+180s ===
+NAME                                          REFERENCE            TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   10348m/10   1         10        5          16m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-2hgsh   1/1     Running   0          2m20s
+pod/testapp-59fc97464b-7wj7w   1/1     Running   0          2m20s
+pod/testapp-59fc97464b-9gtzf   1/1     Running   0          2m35s
+pod/testapp-59fc97464b-dmrwf   1/1     Running   0          2m5s
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          3m34s
+
+=== T+210s ===
+NAME                                          REFERENCE            TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   10279m/10   1         10        5          17m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-2hgsh   1/1     Running   0          2m50s
+pod/testapp-59fc97464b-7wj7w   1/1     Running   0          2m50s
+pod/testapp-59fc97464b-9gtzf   1/1     Running   0          3m5s
+pod/testapp-59fc97464b-dmrwf   1/1     Running   0          2m35s
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          4m4s
+
+=== T+240s ===
+NAME                                          REFERENCE            TARGETS     MINPODS   MAXPODS   REPLICAS   AGE
+horizontalpodautoscaler.autoscaling/testapp   Deployment/testapp   10265m/10   1         10        5          17m
+
+NAME                           READY   STATUS    RESTARTS   AGE
+pod/testapp-59fc97464b-2hgsh   1/1     Running   0          3m20s
+pod/testapp-59fc97464b-7wj7w   1/1     Running   0          3m20s
+pod/testapp-59fc97464b-9gtzf   1/1     Running   0          3m35s
+pod/testapp-59fc97464b-dmrwf   1/1     Running   0          3m5s
+pod/testapp-59fc97464b-gbxwz   1/1     Running   0          4m34s
+

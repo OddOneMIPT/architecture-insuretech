@@ -1,0 +1,47 @@
+# Минимальные values для kube-prometheus-stack в minikube.
+# - выключаем тяжёлые компоненты (Grafana, Alertmanager) — нам нужен только Prometheus + ServiceMonitor CRD
+# - снижаем requests/limits под локальный кластер
+# - разрешаем подбор ServiceMonitor по любому namespace, без label-фильтра
+
+alertmanager:
+  enabled: false
+
+grafana:
+  enabled: false
+
+prometheusOperator:
+  resources:
+    requests:
+      cpu: 50m
+      memory: 100Mi
+    limits:
+      memory: 200Mi
+
+prometheus:
+  prometheusSpec:
+    # Подбирать ServiceMonitor без ограничений по label.
+    serviceMonitorSelectorNilUsesHelmValues: false
+    serviceMonitorSelector: {}
+    serviceMonitorNamespaceSelector: {}
+    # И PodMonitor тоже
+    podMonitorSelectorNilUsesHelmValues: false
+    podMonitorSelector: {}
+    podMonitorNamespaceSelector: {}
+    resources:
+      requests:
+        cpu: 100m
+        memory: 256Mi
+      limits:
+        memory: 512Mi
+    retention: 6h
+    scrapeInterval: 15s
+    evaluationInterval: 15s
+
+kubeStateMetrics:
+  enabled: true
+
+nodeExporter:
+  enabled: false
+
+defaultRules:
+  create: false

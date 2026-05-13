@@ -1,0 +1,127 @@
+{
+    "kind": "MetricValueList",
+    "apiVersion": "custom.metrics.k8s.io/v1beta1",
+    "metadata": {},
+    "items": [
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-cbh7z",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "1672m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-cc98s",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "309m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-gcr4f",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "290m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-gkbzk",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "309m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-jt5g2",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "309m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-p6s9x",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "290m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-r2tff",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "290m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-rtmld",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "195m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-zdz74",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "290m",
+            "selector": null
+        },
+        {
+            "describedObject": {
+                "kind": "Pod",
+                "namespace": "insuretech-task2",
+                "name": "testapp-56fc9d74d8-zh4wp",
+                "apiVersion": "/v1"
+            },
+            "metricName": "http_requests_per_second",
+            "timestamp": "2026-05-12T07:57:35Z",
+            "value": "290m",
+            "selector": null
+        }
+    ]
+}

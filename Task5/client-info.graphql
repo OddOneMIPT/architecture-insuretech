@@ -1,0 +1,55 @@
+"""
+GraphQL-схема сервиса client-info.
+Эквивалент REST API из Swagger 2.0 (/clients/{id}, /clients/{id}/documents, /clients/{id}/relatives).
+Позволяет потребителю запросить ровно те поля и связанные сущности, которые ему нужны,
+вместо нескольких раздельных REST-вызовов.
+"""
+
+schema {
+  query: Query
+}
+
+type Query {
+  "Получить клиента по идентификатору."
+  client(id: ID!): Client
+
+  "Получить пачку клиентов одним запросом (batch — оптимизация для core-app)."
+  clients(ids: [ID!]!): [Client!]!
+}
+
+"""
+Клиент. Поля documents и relatives — связанные сущности; резолверы должны
+поддерживать DataLoader-батчинг для борьбы с N+1.
+"""
+type Client {
+  id: ID!
+  name: String!
+  age: Int!
+
+  "Документы клиента (паспорта, водительские, СНИЛС и т.п.)."
+  documents: [Document!]!
+
+  "Родственники клиента."
+  relatives: [Relative!]!
+}
+
+"Документ клиента."
+type Document {
+  id: ID!
+  "Тип документа: passport, driver_license, snils, и т.д."
+  type: String!
+  number: String!
+  "Дата выдачи в ISO-8601 (YYYY-MM-DD)."
+  issueDate: String!
+  "Дата окончания действия в ISO-8601 (для бессрочных — null)."
+  expiryDate: String
+}
+
+"Родственник клиента."
+type Relative {
+  id: ID!
+  "Тип родства: spouse, child, parent, sibling, и т.д."
+  relationType: String!
+  name: String!
+  age: Int!
+}
